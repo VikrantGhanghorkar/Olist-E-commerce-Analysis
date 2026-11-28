@@ -108,8 +108,8 @@ Olist_Ecommerce_Analysis_Project/
 │   ├── Olist_Ecommerce_Analysis.pbix
 │   └── Screenshots/                 # Three report pages + initial/final model views
 ├── Documentation/
-│   ├── Project_Report.docx / .pdf
-│   ├── Stakeholder_Findings_Recommendations.docx / .pdf
+│   ├── Project_Report.pdf
+│   ├── Stakeholder_Findings_Recommendations.pdf
 │   └── Figures/                     # SQL Server schema and Power BI model
 └── assets/                          # Dashboard and schema images for README
 ```
