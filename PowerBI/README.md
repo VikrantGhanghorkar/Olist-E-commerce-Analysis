@@ -43,7 +43,7 @@ The category-level review measures use `TREATAS` to transfer order IDs associate
 
 ## Modelling diagrams
 
-- [Screenshots/PowerBI_Initial_Imported_Model.png](Screenshots/PowerBI_Initial_Imported_Model.png) — genuine screenshot of the initial imported Power BI relationship view, before analytical reshaping.
+- [`Screenshots/PowerBI_Initial_Imported_Model.png`](Screenshots/PowerBI_Initial_Imported_Model.png) — genuine screenshot of the initial imported Power BI relationship view, before analytical reshaping.
 - [`Screenshots/PowerBI_Analytical_Model.png`](Screenshots/PowerBI_Analytical_Model.png) — final Power BI analytical model.
 - [`../SQL/Screenshots/SQL_Server_Source_Relationship_Diagram.png`](../SQL/Screenshots/SQL_Server_Source_Relationship_Diagram.png) — SQL Server relational schema designed and implemented during the project. It is a separate database-layer diagram.
 
