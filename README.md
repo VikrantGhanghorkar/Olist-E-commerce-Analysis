@@ -97,6 +97,10 @@ Olist_Ecommerce_Analysis_Project/
 │   ├── 03_Customer_Analysis.sql
 │   ├── 04_Product_Performance.sql
 │   └── 05_Customer_Experience.sql
+├── Data/
+│   ├── README.md
+│   ├── Source_Information.md
+│   └── Raw/                         # Eight original CSV files
 ├── PowerBI/
 │   ├── README.md
 │   ├── DAX_Reference.md
@@ -129,10 +133,6 @@ Olist_Ecommerce_Analysis_Project/
 - Delivery/review differences are associations, not causal estimates.
 - Payment records, order items, orders and reviews have different grains and must not be combined indiscriminately.
 - The geolocation file was excluded, so no latitude/longitude mapping is included.
-
-## Public repository contents
-
-This repository package omits the `Data/` directory and all source CSV files to keep the download small. The PBIX may contain imported source records; its redistribution must remain non-commercial and comply with the dataset CC BY-NC-SA 4.0 attribution and ShareAlike terms.
 
 ## Licence and attribution
 
